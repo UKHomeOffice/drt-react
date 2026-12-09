@@ -10,7 +10,7 @@ platform:
 steps:
   - name: Unit tests
     pull: if-not-exists
-    image: quay.io/ukhomeofficedigital/scala-sbt-nodejs:v1.4.0-debian12-jdk17-node20.19
+    image: quay.io/ukhomeofficedigital/scala-sbt-nodejs:v2.0.0-debian12-jdk17-node22.23.5
     commands:
       - /root/entrypoint.sh
       - npm ci
